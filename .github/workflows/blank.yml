@@ -23,7 +23,7 @@ jobs:
           gradle-version: 8.7
 
       - name: Descomprimir proyecto
-        run: run: unzip -q LiquidDock*.zip
+        run: unzip -q LiquidDock*.zip
 
       - name: Compilar
         working-directory: LiquidDock
